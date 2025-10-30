@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT BIODATA</title>
+    <link rel="shortcut icon" href="images/shape-6.webp" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="parent">
+      
+            <h1 class="e1">Student Bio Data For Tertiary Institution</h1>
+        <div id="child">
+
+            <form action="" method="" id="boy" name="boy" onsubmit="return validateform()">
+        <input type="text" name="name" id="name" placeholder="Fullname">
+
+        <select name="gender" id="gender">
+            <option value="">GENDER</option>
+            <option value="MALE">MALE</option>
+            <option value="FEMALE">FEMALE</option>
+        </select>
+
+        <input type="text" name="address" id="address" placeholder="Address">
+
+<input type="text" id="stateSearch" placeholder="Search State..." onkeyup="filterStates()">
+<select id="state" onchange="populateLGA()">
+  <option value="">Select State of Origin</option>
+</select>
+
+
+<input type="text" id="lgaSearch" placeholder="Search LGA..." onkeyup="filterLGA()">
+<select id="local">
+  <option value="">Select Local Government</option>
+</select>
+
+
+<input type="text" id="uniSearch" placeholder="Search University..." onkeyup="filterUniversities()">
+<select id="university">
+  <option value="">Select University</option>
+</select>
+
+
+
+        <input type="date" name="dob" id="dob" placeholder="Date of Birth">
+        <select name="blood" id="blood">
+          <option value="">BLOOD GROUP</option>
+          <option value="A+">A+</option>
+          <option value="A-">A-</option>
+          <option value="B+">B+</option>
+          <option value="B-">B-</option>
+          <option value="O+">O+</option>
+          <option value="O-">O-</option>
+          <option value="AB+">AB+</option>
+          <option value="AB-">AB-</option>
+        </select>
+
+<input type="text" id="deptSearch" placeholder="Search Department..." onkeyup="filterDepartments()">
+<select id="department" onchange="LevelSelection()">
+  <option value="">Select Department</option>
+</select>
+
+
+
+        <select id="clas">
+          <option value="">STUDENT CLASS</option>
+           </select>
+
+        <input type="submit" value="Submit" id="submit">
+            </form>
+        </div>
+    </div>
+
+      <script src="script.js" defer></script>
+</body>
+</html>
